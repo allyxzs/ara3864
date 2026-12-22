@@ -1,0 +1,10 @@
+name: ara3864
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Accessible Home Guide — interactive guide to accessible home good practices with examples and frequently asked questions (ARA 3864, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3864:
+    main: src/main.cr
